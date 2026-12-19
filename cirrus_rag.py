@@ -80,7 +80,7 @@ def source_label(metadata):
 def source_link(metadata):
     """Deep link to the cited location where the format allows it."""
     if metadata["source_type"] == "pdf":
-        return f"{metadata['source']}#page={metadata['page_number']}"
+        return f"{metadata['source']}#page={metadata.get('pdf_page', metadata['page_number'])}"
 
     if metadata["source_type"] == "youtube":
         return f"{metadata['source']}&t={int(metadata.get('start_seconds', 0))}s"

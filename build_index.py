@@ -122,7 +122,9 @@ def load_whitepaper():
                 "title": "Overview of Amazon Web Services",
                 "category": "whitepaper",
                 "section": "",
-                "page_number": int(label)
+                "page_number": int(label),
+                # Printed labels are offset from the file's pages; viewers' #page= wants the file page
+                "pdf_page": page.metadata["page"] + 1
             }
         ))
 

@@ -15,7 +15,7 @@ A retrieval-augmented AWS assistant that answers from a curated knowledge base, 
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.58-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-8AB4FF)
 
-<img src="assets/chat.png" alt="Cirrus answering a question about Amazon S3 storage classes" width="900"/>
+<img src="assets/chat.png" alt="Cirrus answering a question about protecting S3 data, with a cited source card" width="900"/>
 
 </div>
 
