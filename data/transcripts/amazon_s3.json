@@ -1,0 +1,187 @@
+[
+    {
+        "text": "Companies need to manage massive amounts",
+        "start": 0.0,
+        "duration": 4.04
+    },
+    {
+        "text": "of data in a secure and cost-effective",
+        "start": 1.84,
+        "duration": 4.68
+    },
+    {
+        "text": "way, but complex, siloed, and costly",
+        "start": 4.04,
+        "duration": 6.84
+    },
+    {
+        "text": "storage solutions can slow innovation.",
+        "start": 6.52,
+        "duration": 4.36
+    },
+    {
+        "text": "Amazon S3 is cloud object storage that",
+        "start": 11.04,
+        "duration": 6.28
+    },
+    {
+        "text": "delivers industry-leading scalability,",
+        "start": 14.36,
+        "duration": 5.72
+    },
+    {
+        "text": "data availability, security, and",
+        "start": 17.32,
+        "duration": 4.2
+    },
+    {
+        "text": "performance.",
+        "start": 20.08,
+        "duration": 4.2
+    },
+    {
+        "text": "Use Amazon S3 to store and retrieve any",
+        "start": 21.52,
+        "duration": 4.88
+    },
+    {
+        "text": "amount of data at any time from",
+        "start": 24.28,
+        "duration": 3.44
+    },
+    {
+        "text": "anywhere.",
+        "start": 26.4,
+        "duration": 3.64
+    },
+    {
+        "text": "With Amazon S3, you can store data",
+        "start": 27.72,
+        "duration": 4.64
+    },
+    {
+        "text": "across a range of storage classes based",
+        "start": 30.04,
+        "duration": 4.12
+    },
+    {
+        "text": "on your workloads performance, data",
+        "start": 32.36,
+        "duration": 3.32
+    },
+    {
+        "text": "access,",
+        "start": 34.16,
+        "duration": 5.12
+    },
+    {
+        "text": "resiliency, and cost requirements.",
+        "start": 35.68,
+        "duration": 5.92
+    },
+    {
+        "text": "S3 storage classes provide the lowest",
+        "start": 39.28,
+        "duration": 4.0
+    },
+    {
+        "text": "cost storage for different access",
+        "start": 41.6,
+        "duration": 3.56
+    },
+    {
+        "text": "patterns and the most durable storage in",
+        "start": 43.28,
+        "duration": 4.32
+    },
+    {
+        "text": "the cloud, designed to exceed 11 nines",
+        "start": 45.16,
+        "duration": 5.12
+    },
+    {
+        "text": "of data durability.",
+        "start": 47.6,
+        "duration": 4.88
+    },
+    {
+        "text": "Its flexible management features enable",
+        "start": 50.28,
+        "duration": 4.2
+    },
+    {
+        "text": "you to organize your data, control",
+        "start": 52.48,
+        "duration": 4.32
+    },
+    {
+        "text": "access, realize cost efficiencies,",
+        "start": 54.48,
+        "duration": 4.52
+    },
+    {
+        "text": "enforce security, and meet compliance",
+        "start": 56.8,
+        "duration": 4.64
+    },
+    {
+        "text": "requirements.",
+        "start": 59.0,
+        "duration": 4.88
+    },
+    {
+        "text": "S3 also delivers unmatched security,",
+        "start": 61.44,
+        "duration": 4.72
+    },
+    {
+        "text": "compliance, and audit capabilities to",
+        "start": 63.88,
+        "duration": 5.16
+    },
+    {
+        "text": "help ensure your data is protected.",
+        "start": 66.16,
+        "duration": 4.88
+    },
+    {
+        "text": "Millions of customers of all sizes and",
+        "start": 69.04,
+        "duration": 4.68
+    },
+    {
+        "text": "industries use Amazon S3 to store and",
+        "start": 71.04,
+        "duration": 4.88
+    },
+    {
+        "text": "protect any amount of data for virtually",
+        "start": 73.72,
+        "duration": 4.04
+    },
+    {
+        "text": "any use case,",
+        "start": 75.92,
+        "duration": 4.52
+    },
+    {
+        "text": "such as data lakes, generative AI,",
+        "start": 77.76,
+        "duration": 5.24
+    },
+    {
+        "text": "cloud-native applications, analytics,",
+        "start": 80.44,
+        "duration": 5.44
+    },
+    {
+        "text": "and backup and archival.",
+        "start": 83.0,
+        "duration": 7.12
+    },
+    {
+        "text": "Start your AWS journey today.",
+        "start": 85.88,
+        "duration": 4.24
+    }
+]

@@ -1,0 +1,8 @@
+Metric,Result
+Questions (in-domain / out-of-scope),11 / 3
+Source Hit@5 (category-level),100%
+In-domain answer rate,100%
+Citation coverage of answers,100%
+Out-of-scope refusal accuracy,100%
+Median retrieval latency,0.02 s
+Median generation latency (in-domain),0.54 s

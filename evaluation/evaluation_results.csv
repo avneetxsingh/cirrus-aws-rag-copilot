@@ -1,0 +1,61 @@
+question,in_domain,expected_categories,retrieved_categories,hit_at_5,answered,has_citations,cited_sources,retrieval_seconds,generation_seconds,answer
+What is Amazon S3?,True,"['documentation', 'tutorial', 'whitepaper']","['documentation', 'whitepaper']",True,True,True,1,0.07,0.58,"**Amazon S3 (Amazon Simple Storage Service)** is an object‑storage service that provides industry‑leading scalability, durability (designed for 99.999999999 % or “11 9s”), data availability, security, and performance. It lets customers of any size store and protect any amount of data for many use cases—including websites, mobile apps, backup and restore, archiving, enterprise applications, IoT devices, and big‑data analytics. The service also offers easy‑to‑use management features for organizing data and configuring fine‑grained access controls to meet business, organizational, and compliance requirements[1]."
+What are the different Amazon S3 storage classes?,True,"['documentation', 'whitepaper']","['documentation', 'tutorial', 'whitepaper']",True,True,True,3,0.02,0.55,"**Amazon S3 storage classes**
+
+- **S3 Standard** – for frequently accessed data.  
+- **S3 Intelligent‑Tiering** – automatically moves data among four tiers for unknown or changing access patterns.  
+- **S3 Express One Zone** – for the most frequently accessed data stored in a single Availability Zone.  
+- **S3 Standard‑Infrequent Access (S3 Standard‑IA)** – for less‑frequently accessed data with rapid access.  
+- **S3 One Zone‑Infrequent Access (S3 One Zone‑IA)** – same as Standard‑IA but stored in one zone.  
+- **S3 Glacier Instant Retrieval** – archive storage that provides immediate access.  
+- **S3 Glacier Flexible Retrieval** – archive storage for occasional access with configurable retrieval times.  
+- **S3 Glacier Deep Archive** – lowest‑cost archive for data accessed rarely.  
+
+**Sources**  
+- Overview of storage classes listing Standard, Intelligent‑Tiering, Express One Zone, Standard‑IA, One Zone‑IA, Glacier Instant Retrieval[1].  
+- Additional archive classes (Glacier Flexible Retrieval, Glacier Deep Archive) mentioned in the feature description[2].  
+- Details on Intelligent‑Tiering’s four access tiers[3]."
+What is Amazon EC2?,True,['whitepaper'],['whitepaper'],True,True,True,2,0.02,0.39,"**Amazon EC2 (Amazon Elastic Compute Cloud)**  
+
+- A web service that provides secure, resizable compute capacity in the cloud, giving you complete control over your computing resources[1].  
+- It lets you obtain and configure capacity quickly, reducing the time to launch new server instances to minutes, so you can scale capacity up or down as your workload changes[2].  
+- You pay only for the capacity you actually use, and it offers tools for building failure‑resilient applications and isolating from common failure scenarios[2]."
+What is AWS Lambda used for?,True,['whitepaper'],['whitepaper'],True,True,True,1,0.02,0.41,"**AWS Lambda** is a server‑less compute service that lets you run your code without provisioning or managing any servers.  
+
+- You only pay for the actual compute time your code uses; there is no charge when it isn’t running.  
+- It can run code for virtually any type of application or backend service, providing high‑availability scaling automatically.  
+- You can trigger Lambda functions automatically from other AWS services or invoke them directly from web or mobile apps.  
+
+These capabilities are described in the AWS overview passage about Lambda[1]."
+How does Netflix use AWS infrastructure?,True,['case_study'],"['case_study', 'whitepaper']",True,True,True,1,0.02,0.54,"Netflix runs its entire streaming and analytics platform on Amazon Web Services. By using AWS, Netflix can:
+
+- **Rapidly provision compute and storage** – it can launch thousands of servers and terabytes of storage within minutes to meet global demand[1].  
+- **Deliver content worldwide** – the AWS backbone lets Netflix stream movies and TV shows to users on the web, tablets, and mobile devices from any location[1].  
+- **Run its analytics workloads** – Netflix leverages AWS to operate its analytics platform, ensuring optimal performance for its global service[1].  
+
+These capabilities enable Netflix to provide seamless, global video delivery and scale its operations quickly."
+What are the benefits of cloud computing?,True,['whitepaper'],['whitepaper'],True,True,True,2,0.01,0.77,"**Benefits of cloud computing**
+
+- **Convert fixed costs to variable costs** – Pay only for the resources you actually consume instead of making large upfront hardware investments. [2]  
+- **Achieve massive economies of scale** – Shared usage across many customers lets the provider offer lower per‑unit prices, reducing your variable costs. [2]  
+- **Eliminate capacity‑guessing** – You can provision exactly the amount of compute, storage, or other resources you need, scaling up or down on demand and avoiding idle capacity or shortages. [2]  
+- **Rapid, on‑demand access to IT resources** – Instantly obtain servers, storage, databases, and a broad set of services over the internet, paying only for what you use. [1]  
+- **Reduced need for hardware management** – No heavy‑lifting to purchase, maintain, or operate physical infrastructure; the cloud provider handles the underlying hardware. [1]  
+
+These points capture the primary advantages highlighted in the provided AWS overview passages."
+What is S3 Versioning?,True,['documentation'],['documentation'],True,True,True,2,0.01,0.35,"**S3 Versioning** is an Amazon S3 feature that lets a bucket keep multiple variants of the same object. When versioning is enabled, each new object (or new version of an existing object) receives a unique version ID, allowing you to preserve, retrieve, and restore every version of every object stored in the bucket. This helps recover from unintended user actions or application failures[1][3]."
+What consistency model does Amazon S3 provide?,True,['documentation'],"['documentation', 'whitepaper']",True,True,True,1,0.01,0.47,"Amazon S3 provides **strong read‑after‑write consistency** for PUT and DELETE operations on objects in any AWS Region. This consistency applies both to new objects and to overwrites of existing objects, as well as to reads performed via S3 Select, ACLs, object tags, and metadata operations such as HEAD object [1]."
+How durable is data stored in Amazon S3?,True,"['documentation', 'tutorial', 'whitepaper']","['documentation', 'tutorial', 'whitepaper']",True,True,True,2,0.04,0.35,- Amazon S3 is designed for **99.999999999% durability** (eleven 9’s) for stored data[1][4].
+What use cases does the Amazon S3 intro video mention?,True,['tutorial'],"['documentation', 'tutorial', 'whitepaper']",True,True,True,1,0.02,1.21,"The Amazon S3 intro video mentions the following use cases:
+
+- Data lakes  
+- Generative AI  
+- Cloud‑native applications  
+- Analytics  
+- Backup and archival  
+
+These are listed in the introductory passage about Amazon S3[1]."
+What is Amazon DynamoDB?,True,['whitepaper'],['whitepaper'],True,True,True,2,0.02,6.59,"Amazon DynamoDB is a fully‑managed key‑value and document database that provides single‑digit millisecond performance at any scale. It offers multi‑Region deployment, built‑in security, backup and restore, and optional in‑memory caching, and can handle massive workloads (e.g., >10 trillion requests per day and peaks of >20 million requests per second) for use cases such as mobile, web, gaming, ad tech, and IoT applications[1][4]."
+Who won the FIFA World Cup in 2022?,False,[],[],,False,False,0,0.02,0.0,"I couldn't find that in my knowledge base. I can only answer questions about the AWS sources I've indexed: the AWS overview whitepaper, the Amazon S3 user guide, the Netflix case study and an Amazon S3 intro video."
+What is the recipe for chocolate cake?,False,[],[],,False,False,0,0.03,0.0,"I couldn't find that in my knowledge base. I can only answer questions about the AWS sources I've indexed: the AWS overview whitepaper, the Amazon S3 user guide, the Netflix case study and an Amazon S3 intro video."
+How do I create a Google Cloud Storage bucket?,False,[],"['documentation', 'whitepaper']",,False,False,0,0.02,6.71,"I couldn't find that in my knowledge base. I can only answer questions about the AWS sources I've indexed: the AWS overview whitepaper, the Amazon S3 user guide, the Netflix case study and an Amazon S3 intro video."
